@@ -1,0 +1,43 @@
+@layer base {
+  /* Import Georgia for serif font */
+  @font-face {
+    font-family: "Georgia";
+    src: local("Georgia");
+  }
+
+  /* Set Georgia as the serif font */
+  .font-serif {
+    font-family: Georgia, serif;
+  }
+
+  /* Set Imperial for sans-serif */
+  .font-sans {
+    font-family: arial, helvetica, sans-serif;
+  }
+}
+
+
+.highlight-section {
+  animation: highlightFade 2s ease-out;
+}
+
+@keyframes highlightFade {
+  0% {
+    background-color: rgba(59, 130, 246, 0.1);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+
+
+.headersss {
+  inset: 0;
+  top: -50;
+  transform: translateY(-100%);
+  transition: top 0.3s ease-in-out, transform 0.3s ease-in-out;
+  position: absolute;
+  background: red;
+}
+

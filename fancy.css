@@ -1,0 +1,68 @@
+/* Remove the white frame from the f-html wrapper */
+.fb-borderless .f-html {
+  --f-html-padding: 100 !important;
+  --f-html-bg: transparent !important;
+  --f-html-margin: 1000 !important;
+
+  padding: 100 !important;
+  background: transparent !important;
+  margin: 100 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Keep other overrides, just in case */
+.fb-borderless.fancybox__container {
+  --fancybox-bg: rgba(0,0,0,.92);
+  --fancybox-content-bg: transparent;
+  --fancybox-content-padding: 0;
+  --fancybox-content-radius: 0;
+  --fancybox-content-shadow: none;
+  --fancybox-slide-gap: 0;
+}
+
+
+.fb-borderless .fancybox__slide,
+.fb-borderless .fancybox__content {
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+.fb-borderless .fancybox__iframe {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* Hide caption if it creates another bar */
+.fb-borderless .fancybox__caption { display: none !important; }
+
+/* borderless + responsive portrait sizing */
+.fb-reel.fancybox__container{
+  --fancybox-bg: rgba(0,0,0,.92);
+  --fancybox-content-bg: transparent;
+  --fancybox-content-padding: 0;
+  --fancybox-content-radius: 0;
+  --fancybox-content-shadow: none;
+  --fancybox-slide-gap: 0;
+}
+
+/* kill the white card */
+.fb-reel .f-html{ --f-html-padding:0; --f-html-bg:transparent; padding:0; background:transparent; margin:0; }
+.fb-reel .fancybox__slide,
+.fb-reel .fancybox__content{ padding:0 !important; background:transparent !important; box-shadow:none !important; border:0 !important; }
+
+/* responsive reel (9:16) */
+.fb-reel .fancybox__content .f-html{
+  aspect-ratio: 9 / 16;
+  width: clamp(220px, 56vw, 420px);  /* phones small, tablets medium, desktop capped */
+  height: auto !important;
+  max-height: 88vh;
+}
+.fb-reel .fancybox__iframe{ width:100% !important; height:100% !important; background:transparent !important; border:0 !important; }
+
+/* tweak breakpoints if desired */
+@media (max-width: 380px){ .fb-reel .fancybox__content .f-html .html5-video-player .f-iframe{ width: 86vw; } }
+@media (min-width: 640px){ .fb-reel .fancybox__content .f-html .html5-video-player .f-iframe{ width: min(60vw, 360px); } }
+@media (min-width: 1024px){ .fb-reel .fancybox__content .f-html .html5-video-player .f-iframe{ width: min(45vw, 420px); } }

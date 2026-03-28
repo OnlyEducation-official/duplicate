@@ -1,0 +1,672 @@
+{
+    "streams": [
+      {
+        "name": "Engineering",
+        "icon": "⚙️",
+        "link": "/universities/engineering",
+        "colleges": {
+          "categories": [
+           
+            {
+              "name": "Private Engineering Colleges",
+              "link": "/universities/engineering?ownership=Private"
+            },
+            {
+              "name": "Government Engineering Colleges",
+              "link": "/universities/engineering?ownership=Government"
+            },
+            {
+              "name": "Engineering Colleges in Mumbai",
+              "link": "/universities/engineering?city=mumbai"
+            },
+            {
+              "name": "Engineering Colleges in Pune",
+              "link": "/universities/engineering?city=pune"
+            },
+            {
+              "name": "Engineering Colleges in Hyderabad",
+              "link": "/universities/engineering?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "B.Tech - Computer Science",
+              "link": "/courses/b-tech-in-computer-science"
+            },
+            {
+              "name": "B.Tech - Aerospace Engineering",
+              "link": "/courses/b-tech-aerospace-engineering"
+            },
+            {
+              "name": "B.Tech - Chemical Engineering",
+              "link": "/courses/b-tech-chemical-engineering"
+            },
+            {
+              "name": "B.Tech - Civil Engineering",
+              "link": "/courses/b-tech-civil-engineering"
+            },
+            {
+              "name": "M.Tech - Computer Science",
+              "link": "/courses/m-tech-computer-science"
+            },
+            {
+              "name": "M.Tech - Data Science",
+              "link": "/courses/m-tech-data-science"
+            }
+          ],
+          "exams": [
+            {
+              "name": "JEE Advanced",
+              "link": "/exams/jee-advanced-joint-entrance-exam-advanced"
+            },
+            {
+              "name": "JEE Main",
+              "link": "/exams/jee-main-joint-entrance-examination-main"
+            },
+            {
+              "name": "AEEE",
+              "link": "/exams/aaeee-avinashilingam-engineering-entrance-examination"
+            },
+            {
+              "name": "KRLMPCA CET",
+              "link": "/exams/krlmpca-cet-karnataka-religious-and-linguistic-minority-professional-colleges-association-common-entrance-test"
+            },
+            {
+              "name": "JET - Jain Entrance Test",
+              "link": "/exams/jet-jain-entrance-test"
+            },
+            {
+              "name": "TS PGECET",
+              "link": "/exams/ap-pgecet-andhra-pradesh-post-graduate-engineering-common-entrance-test"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Medical",
+        "icon": "🏥",
+        "link": "/universities/medical",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Medical Colleges",
+              "link": "/universities/medical?ownership=Private"
+            },
+            {
+              "name": "Government Medical Colleges",
+              "link": "/universities/medical?ownership=Government"
+            },
+            {
+              "name": "Medical Colleges in Mumbai",
+              "link": "/universities/medical?city=mumbai"
+            },
+            {
+              "name": "Medical Colleges in Pune",
+              "link": "/universities/medical?city=pune"
+            },
+            {
+              "name": "Medical Colleges in Hyderabad",
+              "link": "/universities/medical?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "MBBS",
+              "link": "/courses/bachelor-of-medicine-bachelor-of-surgery-mbbs-1"
+            },
+            {
+              "name": "BAMS",
+              "link": "/courses/bachelor-of-ayurveda-medical-and-surgery"
+            },
+            {
+              "name": "Doctorate of Medicine",
+              "link": "/courses/doctorate-of-medicine"
+            },
+            {
+              "name": "Bachelor of Dental Surgery",
+              "link": "/courses/bachelor-of-dental-surgery"
+            },
+            {
+              "name": "Master of Dental Surgery",
+              "link": "/courses/master-of-dental-surgery"
+            },
+            {
+              "name": "General Nursing and Midwifery",
+              "link": "/courses/general-nursing-and-midwifery"
+            }
+          ],
+          "exams": [
+            {
+              "name": "NEET",
+              "link": "/exams/neet-national-eligibility-cum-entrance-test"
+            },
+            {
+              "name": "NEET MDS",
+              "link": "/exams/neet-mds-national-eligibility-cum-entrance-test-for-mds"
+            },
+            {
+              "name": "NEET PG",
+              "link": "/exams/neet-pg-national-eligibility-cum-entrance-test-for-post-graduate"
+            },
+            {
+              "name": "NEET SS",
+              "link": "/exams/neet-ss-national-eligibility-cum-entrance-test-super-specialty"
+            },
+            {
+              "name": "AIIMS NURSING",
+              "link": "/exams/aiims-nursing-all-india-institute-of-medical-sciences-nursing"
+            },
+            {
+              "name": "NILD CET",
+              "link": "/exams/nild-cet-national-institute-for-locomotor-disabilities-common-entrance-test"
+            }
+          ]
+        }
+      },
+      {
+        "name": "MBA",
+        "icon": "📊",
+        "link": "/universities/management",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private MBA Colleges",
+              "link": "/universities/management?ownership=Private"
+            },
+            {
+              "name": "Government MBA Colleges",
+              "link": "/universities/management?ownership=Government"
+            },
+            {
+              "name": "MBA Colleges in Mumbai",
+              "link": "/universities/management?city=mumbai"
+            },
+            {
+              "name": "MBA Colleges in Pune",
+              "link": "/universities/management?city=pune"
+            },
+            {
+              "name": "MBA Colleges in Hyderabad",
+              "link": "/universities/management?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "Executive PGDM",
+              "link": "/courses/executive-pgdm"
+            },
+            {
+              "name": "MBA - Risk Management",
+              "link": "/courses/mba-risk-management"
+            },
+            {
+              "name": "MBA - Operation Management",
+              "link": "/courses/mba-operations-management"
+            },
+            {
+              "name": "MBA - Finance Management",
+              "link": "/courses/mba-finance-management"
+            },
+            {
+              "name": "BBA in Tourism Management",
+              "link": "/courses/bba-in-tourism-management"
+            },
+            {
+              "name": "MBA - Actuarial Science",
+              "link": "/courses/mba-actuarial-science"
+            }
+          ],
+          "exams": [
+            {
+              "name": "CAT - Common Admission Test",
+              "link": "/exams/cat-common-admission-test"
+            },
+            {
+              "name": "MAH MBA-CET",
+              "link": "/exams/mah-mba-cet-maharashtra-mba-common-entrance-test"
+            },
+            {
+              "name": "SNAP",
+              "link": "/exams/snap-symbiosis-national-aptitude-test"
+            },
+            {
+              "name": "CMAT",
+              "link": "/exams/cmat-common-management-admission-test"
+            },
+            {
+              "name": "IBSAT",
+              "link": "/exams/ibsat-ibs-aptitude-test"
+            },
+            {
+              "name": "NMAT",
+              "link": "/exams/nmat-nmat-by-gmac"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Design",
+        "icon": "✏️",
+        "link": "/universities/design",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Design Colleges",
+              "link": "/universities/design?ownership=Private"
+            },
+            {
+              "name": "Government Design Colleges",
+              "link": "/universities/design?ownership=Government"
+            },
+            {
+              "name": "Design Colleges in Mumbai",
+              "link": "/universities/design?city=mumbai"
+            },
+            {
+              "name": "Design Colleges in Pune",
+              "link": "/universities/design?city=pune"
+            },
+            {
+              "name": "Design Colleges in Hyderabad",
+              "link": "/universities/design?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "Bachelor of Design",
+              "link": "/courses/bachelor-of-design"
+            },
+            {
+              "name": "B.Sc Game Designing and Development",
+              "link": "/courses/b-sc-game-designing-and-development"
+            },
+            {
+              "name": "MBA in Interior Design",
+              "link": "/courses/mba-in-interior-design"
+            },
+            {
+              "name": "Ceramic Design",
+              "link": "/courses/ceramic-design"
+            },
+            {
+              "name": "BA in Graphic Design",
+              "link": "/courses/ba-in-graphic-design"
+            },
+            {
+              "name": "Landscape Design",
+              "link": "/courses/landscape-design"
+            }
+          ],
+          "exams": [
+            {
+              "name": "AIEED",
+              "link": "/exams/aieed-all-india-entrance-examination-for-design"
+            },
+            {
+              "name": "NIFT Entrance Exam",
+              "link": "/exams/nift-entrance-exam-national-institute-of-fashion-technology-entrance-examination"
+            },
+            {
+              "name": "IICD Entrance Test",
+              "link": "/exams/iicd-entrance-test-indian-institute-of-crafts-and-design-entrance-test"
+            },
+            {
+              "name": "CEED",
+              "link": "/exams/ceed-common-entrance-examination-for-design"
+            },
+            {
+              "name": "UPESDAT",
+              "link": "/exams/upesdat-upes-design-aptitude-test"
+            },
+            {
+              "name": "SMEAT",
+              "link": "/exams/smeat-srishti-manipal-entrance-and-aptitude-test"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Law",
+        "icon": "⚖️",
+        "link": "/universities/law",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Law Colleges",
+              "link": "/universities/law?ownership=Private"
+            },
+            {
+              "name": "Government Law Colleges",
+              "link": "/universities/law?ownership=Government"
+            },
+            {
+              "name": "Law Colleges in Mumbai",
+              "link": "/universities/law?city=mumbai"
+            },
+            {
+              "name": "Law Colleges in Pune",
+              "link": "/universities/law?city=pune"
+            },
+            {
+              "name": "Law Colleges in Hyderabad",
+              "link": "/universities/law?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "Corporate Law",
+              "link": "/courses/corporate-law"
+            },
+            {
+              "name": "Environmental Law",
+              "link": "/courses/environmental-law"
+            },
+            {
+              "name": "Maritime Law",
+              "link": "/courses/maritime-law"
+            },
+            {
+              "name": "MBA in Business Law",
+              "link": "/courses/mba-in-business-law"
+            },
+            {
+              "name": "Energy Law",
+              "link": "/courses/energy-law"
+            },
+            {
+              "name": "Post Graduate Diploma in Corporate Law",
+              "link": "/courses/post-graduate-diploma-in-corporate-law"
+            }
+          ],
+          "exams": [
+            {
+              "name": "CLAT",
+              "link": "/exams/clat-common-law-admission-test"
+            },
+            {
+              "name": "NMIMS-LAT",
+              "link": "/exams/nmims-lat-nmims-law-aptitude-test"
+            },
+            {
+              "name": "AP LAWCET",
+              "link": "/exams/ap-lawcet-andhra-pradesh-law-common-entrance-test"
+            },
+            {
+              "name": "AIL LET",
+              "link": "/exams/ail-let-army-institute-of-law-entrance-test"
+            },
+            {
+              "name": "AILET PG",
+              "link": "/exams/ailet-pg-all-india-law-entrance-test-for-llm"
+            },
+            {
+              "name": "AIBE",
+              "link": "/exams/aibe-all-india-bar-examination"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Pharmacy",
+        "icon": "💊",
+        "link": "/universities/pharmacy",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Pharmacy Colleges",
+              "link": "/universities/pharmacy?ownership=Private"
+            },
+            {
+              "name": "Government Pharmacy Colleges",
+              "link": "/universities/pharmacy?ownership=Government"
+            },
+            {
+              "name": "Pharmacy Colleges in Mumbai",
+              "link": "/universities/pharmacy?city=mumbai"
+            },
+            {
+              "name": "Pharmacy Colleges in Pune",
+              "link": "/universities/pharmacy?city=pune"
+            },
+            {
+              "name": "Pharmacy Colleges in Hyderabad",
+              "link": "/universities/pharmacy?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "M.Pharm in Pharmaceutics",
+              "link": "/courses/m-pharm-in-pharmaceutics"
+            },
+            {
+              "name": "M.Pharm in Pharmacognosy",
+              "link": "/courses/m-pharm-in-pharmacognosy"
+            },
+            {
+              "name": "Diploma in Nursing Care Assistant",
+              "link": "/courses/diploma-in-nursing-care-assistant"
+            },
+            {
+              "name": "Diploma in Naturopathy",
+              "link": "/courses/diploma-in-naturopathy"
+            },
+            {
+              "name": "M.Pharm Industrial Pharmacy",
+              "link": "/courses/m-pharm-industrial-pharmacy"
+            },
+            {
+              "name": "M.Pharm in Clinical Practice and Research",
+              "link": "/courses/m-pharm-in-clinical-practice-and-research"
+            }
+          ],
+          "exams": [
+            {
+              "name": "NIPER JEE",
+              "link": "/exams/niper-jee-national-institute-of-pharmaceutical-education-and-research-joint-entrance-exam"
+            },
+            {
+              "name": "KAHER-AIET",
+              "link": "/exams/kaher-aiet-kle-academy-of-higher-education-and-research-all-india-entrance-test"
+            },
+            {
+              "name": "GPAT",
+              "link": "/exams/gpat-graduate-pharmacy-aptitude-test"
+            },
+            {
+              "name": "CG PPHT",
+              "link": "/exams/cg-ppht-chhattisgarh-pre-pharmacy-test"
+            },
+            {
+              "name": "UPESPAT",
+              "link": "/exams/upespat-university-of-petroleum-energy-studies-pharma-aptitude-test"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Media",
+        "icon": "🎥",
+        "link": "/universities/mass-communications",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Media Colleges",
+              "link": "/universities/mass-communications?ownership=Private"
+            },
+            {
+              "name": "Government Media Colleges",
+              "link": "/universities/mass-communications?ownership=Government"
+            },
+            {
+              "name": "Media Colleges in Mumbai",
+              "link": "/universities/mass-communications?city=mumbai"
+            },
+            {
+              "name": "Media Colleges in Pune",
+              "link": "/universities/mass-communications?city=pune"
+            },
+            {
+              "name": "Media Colleges in Hyderabad",
+              "link": "/universities/mass-communications?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "Fashion Communication",
+              "link": "/courses/fashion-communication"
+            },
+            {
+              "name": "Fashion Illustration",
+              "link": "/courses/fashion-illustration"
+            },
+            {
+              "name": "Diploma in Broadcast Journalism",
+              "link": "/courses/diploma-in-broadcast-journalism"
+            },
+            {
+              "name": "Diploma in Journalism and Mass Communication",
+              "link": "/courses/diploma-in-journalism-and-mass-communication"
+            },
+            {
+              "name": "Bachelors in Media Animation & Design",
+              "link": "/courses/bachelors-in-media-animation-design"
+            },
+            {
+              "name": "Master of Arts in Convergent Journalism",
+              "link": "/courses/master-of-arts-in-convergent-journalism"
+            }
+          ],
+          "exams": [
+            {
+              "name": "JET Exam",
+              "link": "/exams/jet-exam-joint-entrance-test"
+            },
+            {
+              "name": "IIMC Entrance Exam",
+              "link": "/exams/iimc-entrance-exam-indian-institute-of-mass-communication-entrance-examination"
+            },
+            {
+              "name": "ACJ Entrance Exam",
+              "link": "/exams/acj-entrance-exam-asian-college-of-journalism-entrance-examination"
+            },
+            {
+              "name": "GMCET",
+              "link": "/exams/gmcet-global-media-common-entrance-test"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Science",
+        "icon": "🔬",
+        "link": "/universities/science",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Science Colleges",
+              "link": "/universities/science?ownership=Private"
+            },
+            {
+              "name": "Government Science Colleges",
+              "link": "/universities/science?ownership=Government"
+            },
+            {
+              "name": "Science Colleges in Mumbai",
+              "link": "/universities/science?city=mumbai"
+            },
+            {
+              "name": "Science Colleges in Pune",
+              "link": "/universities/science?city=pune"
+            },
+            {
+              "name": "Science Colleges in Hyderabad",
+              "link": "/universities/science?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "BSc Chemistry",
+              "link": "/courses/bsc-chemistry"
+            },
+            {
+              "name": "BSc Nautical Science",
+              "link": "/courses/bsc-in-nautical-science"
+            },
+            {
+              "name": "BSc(Hons) in Physics",
+              "link": "/courses/bsc-hons-in-physics"
+            },
+            {
+              "name": "BSc Mathematics",
+              "link": "/courses/b-sc-mathematics"
+            },
+            {
+              "name": "MSc in Microbiology",
+              "link": "/courses/msc-in-microbiology"
+            },
+          {
+            "name": "MSc Botany",
+            "link": "/courses/m-sc-botany"
+          }
+        ],
+          "exams": []
+        }
+      },
+      {
+        "name": "Arts",
+        "icon": "🎨",
+        "link": "/universities/arts",
+        "colleges": {
+          "categories": [
+            {
+              "name": "Private Arts Colleges",
+              "link": "/universities/arts?ownership=Private"
+            },
+            {
+              "name": "Government Arts Colleges",
+              "link": "/universities/arts?ownership=Government"
+            },
+            {
+              "name": "Arts Colleges in Mumbai",
+              "link": "/universities/arts?city=mumbai"
+            },
+            {
+              "name": "Arts Colleges in Pune",
+              "link": "/universities/arts?city=pune"
+            },
+            {
+              "name": "Arts Colleges in Hyderabad",
+              "link": "/universities/arts?city=hyderabad"
+            }
+          ],
+          "courses": [
+            {
+              "name": "B.A. Political Science",
+              "link": "/courses/b-a-political-science"
+            },
+            {
+              "name": "B.A. Hons Economics",
+              "link": "/courses/ba-hons-economics"
+            },
+            {
+            "name": "Master of Arts",
+            "link": "/courses/master-of-arts"
+          },
+          {
+            "name": "Master of Fine Arts",
+            "link": "/courses/master-of-fine-arts"
+          },
+          {
+            "name": "M.A. Economics",
+            "link": "/courses/master-of-arts"
+          },
+          {
+            "name": "M.A. Political Science",
+            "link": "/courses/m-a-political-science"
+          }
+        ],
+          "exams": []
+        }
+      }
+    ]
+  }

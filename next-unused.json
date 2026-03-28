@@ -1,0 +1,14 @@
+{
+  "debug": false,
+  "include": ["components", "lib", "pages", "app"],
+  "exclude": [
+    "node_modules",
+    ".next",
+    "out",
+    "layout.tsx",
+    "page.tsx",
+    "loading.tsx",
+    "error.tsx"
+  ],
+  "entrypoints": ["app"]
+}

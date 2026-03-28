@@ -1,0 +1,1509 @@
+{
+  "streams": [
+    {
+      "name": "Engineering",
+      "slug": "engineering",
+      "icon": "⚙️",
+      "link": "/universities/engineering",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Engineering Colleges in India",
+            "link":"/universities/engineering"
+          },
+          {
+            "name":"Top Private Engineering Colleges in India",
+            "link":"/universities/engineering?ownership=Private"
+          },
+          {
+            "name":"Top Government Engineering Colleges in India",
+            "link":"/universities/engineering?ownership=Government"
+          },
+          {
+            "name": "Top Engineering Colleges in Maharashtra",
+            "link": "/universities/engineering?state=maharashtra"
+          },
+          {
+            "name": "Top Engineering Colleges in Karnataka",
+            "link": "/universities/engineering?state=karnataka"
+          },
+          {
+            "name": "Top Engineering Colleges in Uttar Pradesh",
+            "link": "/universities/engineering?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Engineering Colleges in Tamil Nadu",
+            "link": "/universities/engineering?state=tamil-nadu"
+          },
+          {
+            "name": "Top Engineering Colleges in Gujarat",
+            "link": "/universities/engineering?state=gujarat"
+          },
+          {
+            "name": "Top Engineering Colleges in Telangana",
+            "link": "/universities/engineering?state=telangana"
+          },
+          {
+            "name": "Top Engineering Colleges in Jharkhand",
+            "link": "/universities/engineering?state=jharkhand"
+          }
+        ],
+        "courses": [
+          {
+            "name": "B.Tech - Computer Science",
+            "link": "/courses/b-tech-in-computer-science"
+          },
+          {
+            "name": "B.Tech - Aerospace Engineering",
+            "link": "/courses/b-tech-aerospace-engineering"
+          },
+          {
+            "name": "B.Tech - Chemical Engineering",
+            "link": "/courses/b-tech-chemical-engineering"
+          },
+          {
+            "name": "B.Tech - Civil Engineering",
+            "link": "/courses/b-tech-civil-engineering"
+          },
+          {
+            "name": "M.Tech - Computer Science",
+            "link": "/courses/m-tech-computer-science"
+          },
+          {
+            "name": "M.Tech - Data Science",
+            "link": "/courses/m-tech-data-science"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/engineering"
+          }
+        ],
+        "exams": [
+          {
+            "name": "JEE Advanced",
+            "link": "/exams/jee-advanced-joint-entrance-exam-advanced"
+          },
+          {
+            "name": "JEE Main",
+            "link": "/exams/jee-main-joint-entrance-examination-main"
+          },
+          {
+            "name": "AEEE",
+            "link": "/exams/aaeee-avinashilingam-engineering-entrance-examination"
+          },
+          {
+            "name": "KRLMPCA CET",
+            "link": "/exams/krlmpca-cet-karnataka-religious-and-linguistic-minority-professional-colleges-association-common-entrance-test"
+          },
+          {
+            "name": "JET - Jain Entrance Test",
+            "link": "/exams/jet-jain-entrance-test"
+          },
+          {
+            "name": "TS PGECET",
+            "link": "/exams/ap-pgecet-andhra-pradesh-post-graduate-engineering-common-entrance-test"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/engineering"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Engineering Colleges in Mumbai",
+            "link": "/universities/engineering?city=mumbai"
+          },
+          {
+            "name": "Top Engineering Colleges in Pune",
+            "link": "/universities/engineering?city=pune"
+          },
+          {
+            "name": "Top Engineering Colleges in Bangalore",
+            "link": "/universities/engineering?city=bangalore"
+          },
+          {
+            "name": "Top Engineering Colleges in Mangalore",
+            "link": "/universities/engineering?city=mangalore"
+          },
+          {
+            "name": "Top Engineering Colleges in New Delhi",
+            "link": "/universities/engineering?city=new-delhi"
+          },
+          {
+            "name": "Top Engineering Colleges in Lucknow",
+            "link": "/universities/engineering?city=lucknow"
+          },
+          {
+            "name": "Top Engineering Colleges in Chennai",
+            "link": "/universities/engineering?city=chennai"
+          },
+          {
+            "name": "Top Engineering Colleges in Jaipur",
+            "link": "/universities/engineering?city=jaipur"
+          },
+          {
+            "name": "Top Engineering Colleges in Kota",
+            "link": "/universities/engineering?city=kota"
+          },
+          {
+            "name": "Top Engineering Colleges in Ahmedabad",
+            "link": "/universities/engineering?city=ahmedabad"
+          },
+          {
+            "name": "Top Engineering Colleges in Vadodara",
+            "link": "/universities/engineering?city=vadodara"
+          },
+          {
+            "name": "Top Engineering Colleges in Visakhapatnam",
+            "link": "/universities/engineering?city=visakhapatnam"
+          },
+          {
+            "name": "Top Engineering Colleges in Hyderabad",
+            "link": "/universities/engineering?city=hyderabad"
+          },
+          {
+            "name": "Top Engineering Colleges in Indore",
+            "link": "/universities/engineering?city=indore"
+          },
+          {
+            "name": "Top Engineering Colleges in Bhopal",
+            "link": "/universities/engineering?city=bhopal"
+          },
+          {
+            "name": "Top Engineering Colleges in Jamshedpur",
+            "link": "/universities/engineering?city=jamshedpur"
+          },
+          {
+            "name": "Top Engineering Colleges in Ranchi",
+            "link": "/universities/engineering?city=ranchi"
+          },
+          {
+            "name": "Top Engineering Colleges in Kolkata",
+            "link": "/universities/engineering?city=kolkata"
+          },
+          {
+            "name": "Top Engineering Colleges in Patna",
+            "link": "/universities/engineering?city=patna"
+          },
+          {
+            "name": "Top Engineering Colleges in Pondicherry",
+            "link": "/universities/engineering?city=pondicherry"
+          },
+          {
+            "name": "Top Engineering Colleges in Raipur",
+            "link": "/universities/engineering?city=raipur"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Medical",
+      "slug": "medical",
+      "icon": "🩺",
+      "link": "/universities/medical",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Medical Colleges in India",
+            "link":"/universities/medical"
+          },
+          {
+            "name":"Top Private Medical Colleges in India",
+            "link":"/universities/medical?ownership=Private"
+          },
+          {
+            "name":"Top Government Medical Colleges in India",
+            "link":"/universities/medical?ownership=Government"
+          },
+          {
+            "name": "Top Medical Colleges in Maharashtra",
+            "link": "/universities/medical?state=maharashtra"
+          },
+          {
+            "name": "Top Medical Colleges in Karnataka",
+            "link": "/universities/medical?state=karnataka"
+          },
+          {
+            "name": "Top Medical Colleges in Uttar Pradesh",
+            "link": "/universities/medical?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Medical Colleges in Tamil Nadu",
+            "link": "/universities/medical?state=tamil-nadu"
+          },
+          {
+            "name": "Top Medical Colleges in Rajasthan",
+            "link": "/universities/medical?state=rajasthan"
+          },
+          {
+            "name": "Top Medical Colleges in Gujarat",
+            "link": "/universities/medical?state=gujarat"
+          },
+          {
+            "name": "Top Medical Colleges in Andhra Pradesh",
+            "link": "/universities/medical?state=andhra-pradesh"
+          },
+          {
+            "name": "Top Medical Colleges in Telangana",
+            "link": "/universities/medical?state=telangana"
+          },
+          {
+            "name": "Top Medical Colleges in Madhya Pradesh",
+            "link": "/universities/medical?state=madhya-pradesh"
+          },
+          {
+            "name": "Top Medical Colleges in Jharkhand",
+            "link": "/universities/medical?state=jharkhand"
+          },
+          {
+            "name": "Top Medical Colleges in West Bengal",
+            "link": "/universities/medical?state=west-bengal"
+          },
+          {
+            "name": "Top Medical Colleges in Bihar",
+            "link": "/universities/medical?state=bihar"
+          }
+        ],
+        "courses": [
+          {
+            "name": "MBBS",
+            "link": "/courses/bachelor-of-medicine-bachelor-of-surgery-mbbs-1"
+          },
+          {
+            "name": "BAMS",
+            "link": "/courses/bachelor-of-ayurveda-medical-and-surgery"
+          },
+          {
+            "name": "Doctorate of Medicine",
+            "link": "/courses/doctorate-of-medicine"
+          },
+          {
+            "name": "Bachelor of Dental Surgery",
+            "link": "/courses/bachelor-of-dental-surgery"
+          },
+          {
+            "name": "Master of Dental Surgery",
+            "link": "/courses/master-of-dental-surgery"
+          },
+          {
+            "name": "General Nursing and Midwifery",
+            "link": "/courses/general-nursing-and-midwifery"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/medical"
+          }
+        ],
+        "exams": [
+          {
+            "name": "NEET",
+            "link": "/exams/neet-national-eligibility-cum-entrance-test"
+          },
+          {
+            "name": "NEET MDS",
+            "link": "/exams/neet-mds-national-eligibility-cum-entrance-test-for-mds"
+          },
+          {
+            "name": "NEET PG",
+            "link": "/exams/neet-pg-national-eligibility-cum-entrance-test-for-post-graduate"
+          },
+          {
+            "name": "NEET SS",
+            "link": "/exams/neet-ss-national-eligibility-cum-entrance-test-super-specialty"
+          },
+          {
+            "name": "AIIMS NURSING",
+            "link": "/exams/aiims-nursing-all-india-institute-of-medical-sciences-nursing"
+          },
+          {
+            "name": "NILD CET",
+            "link": "/exams/nild-cet-national-institute-for-locomotor-disabilities-common-entrance-test"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/medical"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Medical Colleges in Mumbai",
+            "link": "/universities/medical?city=mumbai"
+          },
+          {
+            "name": "Top Medical Colleges in Pune",
+            "link": "/universities/medical?city=pune"
+          },
+          {
+            "name": "Top Medical Colleges in Bangalore",
+            "link": "/universities/medical?city=bangalore"
+          },
+          {
+            "name": "Top Medical Colleges in Mangalore",
+            "link": "/universities/medical?city=mangalore"
+          },
+          {
+            "name": "Top Medical Colleges in New Delhi",
+            "link": "/universities/medical?city=new-delhi"
+          },
+          {
+            "name": "Top Medical Colleges in Lucknow",
+            "link": "/universities/medical?city=lucknow"
+          },
+          {
+            "name": "Top Medical Colleges in Chennai",
+            "link": "/universities/medical?city=chennai"
+          },
+          {
+            "name": "Top Medical Colleges in Jaipur",
+            "link": "/universities/medical?city=jaipur"
+          },
+          {
+            "name": "Top Medical Colleges in Kota",
+            "link": "/universities/medical?city=kota"
+          },
+          {
+            "name": "Top Medical Colleges in Ahmedabad",
+            "link": "/universities/medical?city=ahmedabad"
+          },
+          {
+            "name": "Top Medical Colleges in Vadodara",
+            "link": "/universities/medical?city=vadodara"
+          },
+          {
+            "name": "Top Medical Colleges in Visakhapatnam",
+            "link": "/universities/medical?city=visakhapatnam"
+          },
+          {
+            "name": "Top Medical Colleges in Hyderabad",
+            "link": "/universities/medical?city=hyderabad"
+          },
+          {
+            "name": "Top Medical Colleges in Indore",
+            "link": "/universities/medical?city=indore"
+          },
+          {
+            "name": "Top Medical Colleges in Bhopal",
+            "link": "/universities/medical?city=bhopal"
+          },
+          {
+            "name": "Top Medical Colleges in Jamshedpur",
+            "link": "/universities/medical?city=jamshedpur"
+          },
+          {
+            "name": "Top Medical Colleges in Ranchi",
+            "link": "/universities/medical?city=ranchi"
+          },
+          {
+            "name": "Top Medical Colleges in Kolkata",
+            "link": "/universities/medical?city=kolkata"
+          },
+          {
+            "name": "Top Medical Colleges in Patna",
+            "link": "/universities/medical?city=patna"
+          },
+          {
+            "name": "Top Medical Colleges in Pondicherry",
+            "link": "/universities/medical?city=pondicherry"
+          },
+          {
+            "name": "Top Medical Colleges in Raipur",
+            "link": "/universities/medical?city=raipur"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dental",
+      "slug": "dental",
+      "icon": "🎥",
+      "link": "/universities/dental",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Dental Colleges in India",
+            "link":"/universities/dental"
+          },
+          {
+            "name":"Top Private Dental Colleges in India",
+            "link":"/universities/dental?ownership=Private"
+          },
+          {
+            "name":"Top Government Dental Colleges in India",
+            "link":"/universities/dental?ownership=Government"
+          },
+          {
+            "name": "Top Dental Colleges in Maharashtra",
+            "link": "/universities/dental?state=maharashtra"
+          },
+          {
+            "name": "Top Dental Colleges in Karnataka",
+            "link": "/universities/dental?state=karnataka"
+          },
+          {
+            "name": "Top Dental Colleges in Delhi",
+            "link": "/universities/dental?state=delhi-ncr"
+          },
+          {
+            "name": "Top Dental Colleges in Uttar Pradesh",
+            "link": "/universities/dental?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Dental Colleges in Tamil Nadu",
+            "link": "/universities/dental?state=tamil-nadu"
+          },
+          {
+            "name": "Top Dental Colleges in Rajasthan",
+            "link": "/universities/dental?state=rajasthan"
+          },
+          {
+            "name": "Top Dental Colleges in Gujarat",
+            "link": "/universities/dental?state=gujarat"
+          },
+          {
+            "name": "Top Dental Colleges in Andhra Pradesh",
+            "link": "/universities/dental?state=andhra-pradesh"
+          },
+          {
+            "name": "Top Dental Colleges in Telangana",
+            "link": "/universities/dental?state=telangana"
+          },
+          {
+            "name": "Top Dental Colleges in Madhya Pradesh",
+            "link": "/universities/dental?state=madhya-pradesh"
+          },
+          {
+            "name": "Top Dental Colleges in Jharkhand",
+            "link": "/universities/dental?state=jharkhand"
+          },
+          {
+            "name": "Top Dental Colleges in West Bengal",
+            "link": "/universities/dental?state=west-bengal"
+          },
+          {
+            "name": "Top Dental Colleges in Bihar",
+            "link": "/universities/dental?state=bihar"
+          },
+          {
+            "name": "Top Dental Colleges in Pondicherry",
+            "link": "/universities/dental?state=pondicherry"
+          },
+          {
+            "name": "Top Dental Colleges in Chhattisgarh",
+            "link": "/universities/dental?state=chhattisgarh"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Dental Colleges in Mumbai",
+            "link": "/universities/dental?city=mumbai"
+          },
+          {
+            "name": "Top Dental Colleges in Pune",
+            "link": "/universities/dental?city=pune"
+          },
+          {
+            "name": "Top Dental Colleges in Bangalore",
+            "link": "/universities/dental?city=bangalore"
+          },
+          {
+            "name": "Top Dental Colleges in Mangalore",
+            "link": "/universities/dental?city=mangalore"
+          },
+          {
+            "name": "Top Dental Colleges in New Delhi",
+            "link": "/universities/dental?city=new-delhi"
+          },
+          {
+            "name": "Top Dental Colleges in Lucknow",
+            "link": "/universities/dental?city=lucknow"
+          },
+          {
+            "name": "Top Dental Colleges in Chennai",
+            "link": "/universities/dental?city=chennai"
+          },
+          {
+            "name": "Top Dental Colleges in Jaipur",
+            "link": "/universities/dental?city=jaipur"
+          },
+          {
+            "name": "Top Dental Colleges in Kota",
+            "link": "/universities/dental?city=kota"
+          },
+          {
+            "name": "Top Dental Colleges in Ahmedabad",
+            "link": "/universities/dental?city=ahmedabad"
+          },
+          {
+            "name": "Top Dental Colleges in Vadodara",
+            "link": "/universities/dental?city=vadodara"
+          },
+          {
+            "name": "Top Dental Colleges in Visakhapatnam",
+            "link": "/universities/dental?city=visakhapatnam"
+          },
+          {
+            "name": "Top Dental Colleges in Hyderabad",
+            "link": "/universities/dental?city=hyderabad"
+          },
+          {
+            "name": "Top Dental Colleges in Indore",
+            "link": "/universities/dental?city=indore"
+          },
+          {
+            "name": "Top Dental Colleges in Bhopal",
+            "link": "/universities/dental?city=bhopal"
+          },
+          {
+            "name": "Top Dental Colleges in Jamshedpur",
+            "link": "/universities/dental?city=jamshedpur"
+          },
+          {
+            "name": "Top Dental Colleges in Ranchi",
+            "link": "/universities/dental?city=ranchi"
+          },
+          {
+            "name": "Top Dental Colleges in Kolkata",
+            "link": "/universities/dental?city=kolkata"
+          },
+          {
+            "name": "Top Dental Colleges in Patna",
+            "link": "/universities/dental?city=patna"
+          },
+          {
+            "name": "Top Dental Colleges in Pondicherry",
+            "link": "/universities/dental?city=pondicherry"
+          },
+          {
+            "name": "Top Dental Colleges in Raipur",
+            "link": "/universities/dental?city=raipur"
+          }
+        ],
+        "courses": [
+          {
+            "name": "Bachelor of Dental Surgery",
+            "link": "/courses/bachelor-of-dental-surgery"
+          },
+          {
+            "name": "Master of Dental Surgery",
+            "link": "/courses/master-of-dental-surgery"
+          },
+          {
+            "name": "Diploma in Dental Hygienist",
+            "link": "/courses/diploma-in-dental-hygienist"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/dental"
+          }
+        ],
+        "exams": [
+          {
+            "name": "NEET UG",
+            "link": "/exams/neet-national-eligibility-cum-entrance-test"
+          },
+          {
+            "name": "NEET PG",
+            "link": "/exams/neet-pg-national-eligibility-cum-entrance-test-for-post-graduate"
+          },
+          {
+            "name": "NEET MDS",
+            "link": "/exams/neet-mds-national-eligibility-cum-entrance-test-for-mds"
+          },
+          {
+            "name": "National Exit Test",
+            "link": "/exams/next-national-exit-test"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/dental"
+          }
+        ]
+      }
+    },
+    {
+      "name": "MBA",
+      "slug": "management",
+      "icon": "📊",
+      "link": "/universities/management",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Management Colleges in India",
+            "link":"/universities/management"
+          },
+          {
+            "name":"Top Private Management Colleges in India",
+            "link":"/universities/management?ownership=Private"
+          },
+          {
+            "name":"Top Government Management Colleges in India",
+            "link":"/universities/management?ownership=Government"
+          },
+          {
+            "name": "Top MBA Colleges in Maharashtra",
+            "link": "/universities/management?state=maharashtra"
+          },
+          {
+            "name": "Top MBA Colleges in Karnataka",
+            "link": "/universities/management?state=karnataka"
+          },
+          {
+            "name": "Top MBA Colleges in Delhi",
+            "link": "/universities/management?state=delhi-ncr"
+          },
+          {
+            "name": "Top MBA Colleges in Uttar Pradesh",
+            "link": "/universities/management?state=uttar-pradesh"
+          },
+          {
+            "name": "Top MBA Colleges in Tamil Nadu",
+            "link": "/universities/management?state=tamil-nadu"
+          },
+          {
+            "name": "Top MBA Colleges in Gujarat",
+            "link": "/universities/management?state=gujarat"
+          },
+          {
+            "name": "Top MBA Colleges in Telangana",
+            "link": "/universities/management?state=telangana"
+          },
+          {
+            "name": "Top MBA Colleges in Madhya Pradesh",
+            "link": "/universities/management?state=madhya-pradesh"
+          },
+          {
+            "name": "Top MBA Colleges in West Bengal",
+            "link": "/universities/management?state=west-bengal"
+          },
+          {
+            "name": "Top MBA Colleges in Bihar",
+            "link": "/universities/management?state=bihar"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top MBA Colleges in Mumbai",
+            "link": "/universities/management?city=mumbai"
+          },
+          {
+            "name": "Top MBA Colleges in Pune",
+            "link": "/universities/management?city=pune"
+          },
+          {
+            "name": "Top MBA Colleges in Bangalore",
+            "link": "/universities/management?city=bangalore"
+          },
+          {
+            "name": "Top MBA Colleges in Mangalore",
+            "link": "/universities/management?city=mangalore"
+          },
+          {
+            "name": "Top MBA Colleges in New Delhi",
+            "link": "/universities/management?city=new-delhi"
+          },
+          {
+            "name": "Top MBA Colleges in Lucknow",
+            "link": "/universities/management?city=lucknow"
+          },
+          {
+            "name": "Top MBA Colleges in Chennai",
+            "link": "/universities/management?city=chennai"
+          },
+          {
+            "name": "Top MBA Colleges in Jaipur",
+            "link": "/universities/management?city=jaipur"
+          },
+          {
+            "name": "Top MBA Colleges in Kota",
+            "link": "/universities/management?city=kota"
+          },
+          {
+            "name": "Top MBA Colleges in Ahmedabad",
+            "link": "/universities/management?city=ahmedabad"
+          },
+          {
+            "name": "Top MBA Colleges in Vadodara",
+            "link": "/universities/management?city=vadodara"
+          },
+          {
+            "name": "Top MBA Colleges in Visakhapatnam",
+            "link": "/universities/management?city=visakhapatnam"
+          },
+          {
+            "name": "Top MBA Colleges in Hyderabad",
+            "link": "/universities/management?city=hyderabad"
+          },
+          {
+            "name": "Top MBA Colleges in Indore",
+            "link": "/universities/management?city=indore"
+          },
+          {
+            "name": "Top MBA Colleges in Bhopal",
+            "link": "/universities/management?city=bhopal"
+          },
+          {
+            "name": "Top MBA Colleges in Jamshedpur",
+            "link": "/universities/management?city=jamshedpur"
+          },
+          {
+            "name": "Top MBA Colleges in Ranchi",
+            "link": "/universities/management?city=ranchi"
+          },
+          {
+            "name": "Top MBA Colleges in Kolkata",
+            "link": "/universities/management?city=kolkata"
+          },
+          {
+            "name": "Top MBA Colleges in Patna",
+            "link": "/universities/management?city=patna"
+          },
+          {
+            "name": "Top MBA Colleges in Pondicherry",
+            "link": "/universities/management?city=pondicherry"
+          },
+          {
+            "name": "Top MBA Colleges in Raipur",
+            "link": "/universities/management?city=raipur"
+          }
+        ],
+        "courses": [
+          {
+            "name": "Executive PGDM",
+            "link": "/courses/executive-pgdm"
+          },
+          {
+            "name": "MBA - Risk Management",
+            "link": "/courses/mba-risk-management"
+          },
+          {
+            "name": "MBA - Operation Management",
+            "link": "/courses/mba-operations-management"
+          },
+          {
+            "name": "MBA - Finance Management",
+            "link": "/courses/mba-finance-management"
+          },
+          {
+            "name": "BBA in Tourism Management",
+            "link": "/courses/bba-in-tourism-management"
+          },
+          {
+            "name": "MBA - Actuarial Science",
+            "link": "/courses/mba-actuarial-science"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/management"
+          }
+        ],
+        "exams": [
+          {
+            "name": "CAT - Common Admission Test",
+            "link": "/exams/cat-common-admission-test"
+          },
+          {
+            "name": "MAH MBA-CET",
+            "link": "/exams/mah-mba-cet-maharashtra-mba-common-entrance-test"
+          },
+          {
+            "name": "SNAP",
+            "link": "/exams/snap-symbiosis-national-aptitude-test"
+          },
+          {
+            "name": "CMAT",
+            "link": "/exams/cmat-common-management-admission-test"
+          },
+          {
+            "name": "IBSAT",
+            "link": "/exams/ibsat-ibs-aptitude-test"
+          },
+          {
+            "name": "NMAT",
+            "link": "/exams/nmat-nmat-by-gmac"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/management"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "icon": "✏️",
+      "link": "/universities/design",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Design Colleges in India",
+            "link":"/universities/design"
+          },
+          {
+            "name":"Top Private Design Colleges in India",
+            "link":"/universities/design?ownership=Private"
+          },
+          {
+            "name":"Top Government Design Colleges in India",
+            "link":"/universities/design?ownership=Government"
+          },
+          {
+            "name": "Top Design Colleges in Maharashtra",
+            "link": "/universities/design?state=maharashtra"
+          },
+          {
+            "name": "Top Design Colleges in Karnataka",
+            "link": "/universities/design?state=karnataka"
+          },
+          {
+            "name": "Top Design Colleges in Delhi",
+            "link": "/universities/design?state=delhi-ncr"
+          },
+          {
+            "name": "Top Design Colleges in Uttar Pradesh",
+            "link": "/universities/design?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Design Colleges in Tamil Nadu",
+            "link": "/universities/design?state=tamil-nadu"
+          },
+          {
+            "name": "Top Design Colleges in Rajasthan",
+            "link": "/universities/design?state=rajasthan"
+          },
+          {
+            "name": "Top Design Colleges in Gujarat",
+            "link": "/universities/design?state=gujarat"
+          },
+          {
+            "name": "Top Design Colleges in Andhra Pradesh",
+            "link": "/universities/design?state=andhra-pradesh"
+          },
+          {
+            "name": "Top Design Colleges in Telangana",
+            "link": "/universities/design?state=telangana"
+          },
+          {
+            "name": "Top Design Colleges in Madhya Pradesh",
+            "link": "/universities/design?state=madhya-pradesh"
+          },
+          {
+            "name": "Top Design Colleges in Jharkhand",
+            "link": "/universities/design?state=jharkhand"
+          },
+          {
+            "name": "Top Design Colleges in West Bengal",
+            "link": "/universities/design?state=west-bengal"
+          },
+          {
+            "name": "Top Design Colleges in Bihar",
+            "link": "/universities/design?state=bihar"
+          },
+          {
+            "name": "Top Design Colleges in Pondicherry",
+            "link": "/universities/design?state=pondicherry"
+          },
+          {
+            "name": "Top Design Colleges in Chhattisgarh",
+            "link": "/universities/design?state=chhattisgarh"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Design Colleges in Mumbai",
+            "link": "/universities/design?city=mumbai"
+          },
+          {
+            "name": "Top Design Colleges in Pune",
+            "link": "/universities/design?city=pune"
+          },
+          {
+            "name": "Top Design Colleges in Bangalore",
+            "link": "/universities/design?city=bangalore"
+          },
+          {
+            "name": "Top Design Colleges in Mangalore",
+            "link": "/universities/design?city=mangalore"
+          },
+          {
+            "name": "Top Design Colleges in New Delhi",
+            "link": "/universities/design?city=new-delhi"
+          },
+          {
+            "name": "Top Design Colleges in Lucknow",
+            "link": "/universities/design?city=lucknow"
+          },
+          {
+            "name": "Top Design Colleges in Chennai",
+            "link": "/universities/design?city=chennai"
+          },
+          {
+            "name": "Top Design Colleges in Jaipur",
+            "link": "/universities/design?city=jaipur"
+          },
+          {
+            "name": "Top Design Colleges in Kota",
+            "link": "/universities/design?city=kota"
+          },
+          {
+            "name": "Top Design Colleges in Ahmedabad",
+            "link": "/universities/design?city=ahmedabad"
+          },
+          {
+            "name": "Top Design Colleges in Vadodara",
+            "link": "/universities/design?city=vadodara"
+          },
+          {
+            "name": "Top Design Colleges in Visakhapatnam",
+            "link": "/universities/design?city=visakhapatnam"
+          },
+          {
+            "name": "Top Design Colleges in Hyderabad",
+            "link": "/universities/design?city=hyderabad"
+          },
+          {
+            "name": "Top Design Colleges in Indore",
+            "link": "/universities/design?city=indore"
+          },
+          {
+            "name": "Top Design Colleges in Bhopal",
+            "link": "/universities/design?city=bhopal"
+          },
+          {
+            "name": "Top Design Colleges in Jamshedpur",
+            "link": "/universities/design?city=jamshedpur"
+          },
+          {
+            "name": "Top Design Colleges in Ranchi",
+            "link": "/universities/design?city=ranchi"
+          },
+          {
+            "name": "Top Design Colleges in Kolkata",
+            "link": "/universities/design?city=kolkata"
+          },
+          {
+            "name": "Top Design Colleges in Patna",
+            "link": "/universities/design?city=patna"
+          },
+          {
+            "name": "Top Design Colleges in Pondicherry",
+            "link": "/universities/design?city=pondicherry"
+          },
+          {
+            "name": "Top Design Colleges in Raipur",
+            "link": "/universities/design?city=raipur"
+          }
+        ],
+        "courses": [
+          {
+            "name": "Bachelor of Design",
+            "link": "/courses/bachelor-of-design"
+          },
+          {
+            "name": "B.Sc Game Designing and Development",
+            "link": "/courses/b-sc-game-designing-and-development"
+          },
+          {
+            "name": "MBA in Interior Design",
+            "link": "/courses/mba-in-interior-design"
+          },
+          {
+            "name": "Ceramic Design",
+            "link": "/courses/ceramic-design"
+          },
+          {
+            "name": "BA in Graphic Design",
+            "link": "/courses/ba-in-graphic-design"
+          },
+          {
+            "name": "Landscape Design",
+            "link": "/courses/landscape-design"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/design"
+          }
+        ],
+        "exams": [
+          {
+            "name": "AIEED",
+            "link": "/exams/aieed-all-india-entrance-examination-for-design"
+          },
+          {
+            "name": "NIFT Entrance Exam",
+            "link": "/exams/nift-entrance-exam-national-institute-of-fashion-technology-entrance-examination"
+          },
+          {
+            "name": "IICD Entrance Test",
+            "link": "/exams/iicd-entrance-test-indian-institute-of-crafts-and-design-entrance-test"
+          },
+          {
+            "name": "CEED",
+            "link": "/exams/ceed-common-entrance-examination-for-design"
+          },
+          {
+            "name": "UPESDAT",
+            "link": "/exams/upesdat-upes-design-aptitude-test"
+          },
+          {
+            "name": "SMEAT",
+            "link": "/exams/smeat-srishti-manipal-entrance-and-aptitude-test"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/design"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Law",
+      "slug": "law",
+      "icon": "⚖️",
+      "link": "/universities/law",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Law Colleges in India",
+            "link":"/universities/law"
+          },
+          {
+            "name":"Top Private Law Colleges in India",
+            "link":"/universities/law?ownership=Private"
+          },
+          {
+            "name":"Top Government Law Colleges in India",
+            "link":"/universities/law?ownership=Government"
+          },
+          {
+            "name": "Top Law Colleges in Maharashtra",
+            "link": "/universities/law?state=maharashtra"
+          },
+          {
+            "name": "Top Law Colleges in Karnataka",
+            "link": "/universities/law?state=karnataka"
+          },
+          {
+            "name": "Top Law Colleges in Delhi",
+            "link": "/universities/law?state=delhi-ncr"
+          },
+          {
+            "name": "Top Law Colleges in Uttar Pradesh",
+            "link": "/universities/law?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Law Colleges in Tamil Nadu",
+            "link": "/universities/law?state=tamil-nadu"
+          },
+          {
+            "name": "Top Law Colleges in Rajasthan",
+            "link": "/universities/law?state=rajasthan"
+          },
+          {
+            "name": "Top Law Colleges in Gujarat",
+            "link": "/universities/law?state=gujarat"
+          },
+          {
+            "name": "Top Law Colleges in Andhra Pradesh",
+            "link": "/universities/law?state=andhra-pradesh"
+          },
+          {
+            "name": "Top Law Colleges in Telangana",
+            "link": "/universities/law?state=telangana"
+          },
+          {
+            "name": "Top Law Colleges in Madhya Pradesh",
+            "link": "/universities/law?state=madhya-pradesh"
+          },
+          {
+            "name": "Top Law Colleges in Jharkhand",
+            "link": "/universities/law?state=jharkhand"
+          },
+          {
+            "name": "Top Law Colleges in West Bengal",
+            "link": "/universities/law?state=west-bengal"
+          },
+          {
+            "name": "Top Law Colleges in Bihar",
+            "link": "/universities/law?state=bihar"
+          },
+          {
+            "name": "Top Law Colleges in Pondicherry",
+            "link": "/universities/law?state=pondicherry"
+          },
+          {
+            "name": "Top Law Colleges in Chhattisgarh",
+            "link": "/universities/law?state=chhattisgarh"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Law Colleges in Mumbai",
+            "link": "/universities/law?city=mumbai"
+          },
+          {
+            "name": "Top Law Colleges in Pune",
+            "link": "/universities/law?city=pune"
+          },
+          {
+            "name": "Top Law Colleges in Bangalore",
+            "link": "/universities/law?city=bangalore"
+          },
+          {
+            "name": "Top Law Colleges in Mangalore",
+            "link": "/universities/law?city=mangalore"
+          },
+          {
+            "name": "Top Law Colleges in New Delhi",
+            "link": "/universities/law?city=new-delhi"
+          },
+          {
+            "name": "Top Law Colleges in Lucknow",
+            "link": "/universities/law?city=lucknow"
+          },
+          {
+            "name": "Top Law Colleges in Chennai",
+            "link": "/universities/law?city=chennai"
+          },
+          {
+            "name": "Top Law Colleges in Jaipur",
+            "link": "/universities/law?city=jaipur"
+          },
+          {
+            "name": "Top Law Colleges in Kota",
+            "link": "/universities/law?city=kota"
+          },
+          {
+            "name": "Top Law Colleges in Ahmedabad",
+            "link": "/universities/law?city=ahmedabad"
+          },
+          {
+            "name": "Top Law Colleges in Vadodara",
+            "link": "/universities/law?city=vadodara"
+          },
+          {
+            "name": "Top Law Colleges in Visakhapatnam",
+            "link": "/universities/law?city=visakhapatnam"
+          },
+          {
+            "name": "Top Law Colleges in Hyderabad",
+            "link": "/universities/law?city=hyderabad"
+          },
+          {
+            "name": "Top Law Colleges in Indore",
+            "link": "/universities/law?city=indore"
+          },
+          {
+            "name": "Top Law Colleges in Bhopal",
+            "link": "/universities/law?city=bhopal"
+          },
+          {
+            "name": "Top Law Colleges in Jamshedpur",
+            "link": "/universities/law?city=jamshedpur"
+          },
+          {
+            "name": "Top Law Colleges in Ranchi",
+            "link": "/universities/law?city=ranchi"
+          },
+          {
+            "name": "Top Law Colleges in Kolkata",
+            "link": "/universities/law?city=kolkata"
+          },
+          {
+            "name": "Top Law Colleges in Patna",
+            "link": "/universities/law?city=patna"
+          },
+          {
+            "name": "Top Law Colleges in Pondicherry",
+            "link": "/universities/law?city=pondicherry"
+          },
+          {
+            "name": "Top Law Colleges in Raipur",
+            "link": "/universities/law?city=raipur"
+          }
+        ],
+        "courses": [
+          {
+            "name": "Corporate Law",
+            "link": "/courses/corporate-law"
+          },
+          {
+            "name": "Environmental Law",
+            "link": "/courses/environmental-law"
+          },
+          {
+            "name": "Maritime Law",
+            "link": "/courses/maritime-law"
+          },
+          {
+            "name": "MBA in Business Law",
+            "link": "/courses/mba-in-business-law"
+          },
+          {
+            "name": "Energy Law",
+            "link": "/courses/energy-law"
+          },
+          {
+            "name": "Post Graduate Diploma in Corporate Law",
+            "link": "/courses/post-graduate-diploma-in-corporate-law"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/law"
+          }
+        ],
+        "exams": [
+          {
+            "name": "CLAT",
+            "link": "/exams/clat-common-law-admission-test"
+          },
+          {
+            "name": "NMIMS-LAT",
+            "link": "/exams/nmims-lat-nmims-law-aptitude-test"
+          },
+          {
+            "name": "AP LAWCET",
+            "link": "/exams/ap-lawcet-andhra-pradesh-law-common-entrance-test"
+          },
+          {
+            "name": "AIL LET",
+            "link": "/exams/ail-let-army-institute-of-law-entrance-test"
+          },
+          {
+            "name": "AILET PG",
+            "link": "/exams/ailet-pg-all-india-law-entrance-test-for-llm"
+          },
+          {
+            "name": "AIBE",
+            "link": "/exams/aibe-all-india-bar-examination"
+          }
+          ,
+          {
+            "name":"All Exams",
+            "link":"/exams-list/law"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Media",
+      "slug": "mass-communications",
+      "icon": "🎥",
+      "link": "/universities/mass-communications",
+      "colleges": {
+        "states": [
+          {
+            "name":"Top Media Colleges in India",
+            "link":"/universities/mass-communications"
+          },
+          {
+            "name":"Top Private Media Colleges in India",
+            "link":"/universities/mass-communications?ownership=Private"
+          },
+          {
+            "name":"Top Government Media Colleges in India",
+            "link":"/universities/mass-communications?ownership=Government"
+          },
+          {
+            "name": "Top Media Colleges in Maharashtra",
+            "link": "/universities/mass-communications?state=maharashtra"
+          },
+          {
+            "name": "Top Media Colleges in Karnataka",
+            "link": "/universities/mass-communications?state=karnataka"
+          },
+          {
+            "name": "Top Media Colleges in Delhi",
+            "link": "/universities/mass-communications?state=delhi-ncr"
+          },
+          {
+            "name": "Top Media Colleges in Uttar Pradesh",
+            "link": "/universities/mass-communications?state=uttar-pradesh"
+          },
+          {
+            "name": "Top Media Colleges in Tamil Nadu",
+            "link": "/universities/mass-communications?state=tamil-nadu"
+          },
+          {
+            "name": "Top Media Colleges in Rajasthan",
+            "link": "/universities/mass-communications?state=rajasthan"
+          },
+          {
+            "name": "Top Media Colleges in Gujarat",
+            "link": "/universities/mass-communications?state=gujarat"
+          },
+          {
+            "name": "Top Media Colleges in Andhra Pradesh",
+            "link": "/universities/mass-communications?state=andhra-pradesh"
+          },
+          {
+            "name": "Top Media Colleges in Telangana",
+            "link": "/universities/mass-communications?state=telangana"
+          },
+          {
+            "name": "Top Media Colleges in Madhya Pradesh",
+            "link": "/universities/mass-communications?state=madhya-pradesh"
+          },
+          {
+            "name": "Top Media Colleges in Jharkhand",
+            "link": "/universities/mass-communications?state=jharkhand"
+          },
+          {
+            "name": "Top Media Colleges in West Bengal",
+            "link": "/universities/mass-communications?state=west-bengal"
+          },
+          {
+            "name": "Top Media Colleges in Bihar",
+            "link": "/universities/mass-communications?state=bihar"
+          },
+          {
+            "name": "Top Media Colleges in Pondicherry",
+            "link": "/universities/mass-communications?state=pondicherry"
+          },
+          {
+            "name": "Top Media Colleges in Chhattisgarh",
+            "link": "/universities/mass-communications?state=chhattisgarh"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Top Media Colleges in Mumbai",
+            "link": "/universities/mass-communications?city=mumbai"
+          },
+          {
+            "name": "Top Media Colleges in Pune",
+            "link": "/universities/mass-communications?city=pune"
+          },
+          {
+            "name": "Top Media Colleges in Bangalore",
+            "link": "/universities/mass-communications?city=bangalore"
+          },
+          {
+            "name": "Top Media Colleges in Mangalore",
+            "link": "/universities/mass-communications?city=mangalore"
+          },
+          {
+            "name": "Top Media Colleges in New Delhi",
+            "link": "/universities/mass-communications?city=new-delhi"
+          },
+          {
+            "name": "Top Media Colleges in Lucknow",
+            "link": "/universities/mass-communications?city=lucknow"
+          },
+          {
+            "name": "Top Media Colleges in Chennai",
+            "link": "/universities/mass-communications?city=chennai"
+          },
+          {
+            "name": "Top Media Colleges in Jaipur",
+            "link": "/universities/mass-communications?city=jaipur"
+          },
+          {
+            "name": "Top Media Colleges in Kota",
+            "link": "/universities/mass-communications?city=kota"
+          },
+          {
+            "name": "Top Media Colleges in Ahmedabad",
+            "link": "/universities/mass-communications?city=ahmedabad"
+          },
+          {
+            "name": "Top Media Colleges in Vadodara",
+            "link": "/universities/mass-communications?city=vadodara"
+          },
+          {
+            "name": "Top Media Colleges in Visakhapatnam",
+            "link": "/universities/mass-communications?city=visakhapatnam"
+          },
+          {
+            "name": "Top Media Colleges in Hyderabad",
+            "link": "/universities/mass-communications?city=hyderabad"
+          },
+          {
+            "name": "Top Media Colleges in Indore",
+            "link": "/universities/mass-communications?city=indore"
+          },
+          {
+            "name": "Top Media Colleges in Bhopal",
+            "link": "/universities/mass-communications?city=bhopal"
+          },
+          {
+            "name": "Top Media Colleges in Jamshedpur",
+            "link": "/universities/mass-communications?city=jamshedpur"
+          },
+          {
+            "name": "Top Media Colleges in Ranchi",
+            "link": "/universities/mass-communications?city=ranchi"
+          },
+          {
+            "name": "Top Media Colleges in Kolkata",
+            "link": "/universities/mass-communications?city=kolkata"
+          },
+          {
+            "name": "Top Media Colleges in Patna",
+            "link": "/universities/mass-communications?city=patna"
+          },
+          {
+            "name": "Top Media Colleges in Pondicherry",
+            "link": "/universities/mass-communications?city=pondicherry"
+          },
+          {
+            "name": "Top Media Colleges in Raipur",
+            "link": "/universities/mass-communications?city=raipur"
+          }
+        ],
+        "courses": [
+          {
+            "name": "Fashion Communication",
+            "link": "/courses/fashion-communication"
+          },
+          {
+            "name": "Fashion Illustration",
+            "link": "/courses/fashion-illustration"
+          },
+          {
+            "name": "Diploma in Broadcast Journalism",
+            "link": "/courses/diploma-in-broadcast-journalism"
+          },
+          {
+            "name": "Diploma in Journalism and Mass Communication",
+            "link": "/courses/diploma-in-journalism-and-mass-communication"
+          },
+          {
+            "name": "Bachelors in Media Animation & Design",
+            "link": "/courses/bachelors-in-media-animation-design"
+          },
+          {
+            "name": "Master of Arts in Convergent Journalism",
+            "link": "/courses/master-of-arts-in-convergent-journalism"
+          },
+          {
+            "name": "All Courses",
+            "link": "/course-list/media"
+          }
+        ],
+        "exams": [
+          {
+            "name": "JET Exam",
+            "link": "/exams/jet-exam-joint-entrance-test"
+          },
+          {
+            "name": "IIMC Entrance Exam",
+            "link": "/exams/iimc-entrance-exam-indian-institute-of-mass-communication-entrance-examination"
+          },
+          {
+            "name": "ACJ Entrance Exam",
+            "link": "/exams/acj-entrance-exam-asian-college-of-journalism-entrance-examination"
+          },
+          {
+            "name": "GMCET",
+            "link": "/exams/gmcet-global-media-common-entrance-test"
+          },
+          {
+            "name":"All Exams",
+            "link":"/exams-list/media"
+          }
+        ]
+      }
+    }
+  ]
+}

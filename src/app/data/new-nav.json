@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "taxonomies": {
+    "states": [
+      { "id": "maharashtra", "name": "Maharashtra", "slug": "maharashtra" },
+      { "id": "karnataka", "name": "Karnataka", "slug": "karnataka" },
+      { "id": "uttar-pradesh", "name": "Uttar Pradesh", "slug": "uttar-pradesh" },
+      { "id": "tamil-nadu", "name": "Tamil Nadu", "slug": "tamil-nadu" },
+      { "id": "gujarat", "name": "Gujarat", "slug": "gujarat" },
+      { "id": "telangana", "name": "Telangana", "slug": "telangana" },
+      { "id": "jharkhand", "name": "Jharkhand", "slug": "jharkhand" },
+      { "id": "delhi-ncr", "name": "Delhi", "slug": "delhi-ncr" },
+      { "id": "rajasthan", "name": "Rajasthan", "slug": "rajasthan" },
+      { "id": "andhra-pradesh", "name": "Andhra Pradesh", "slug": "andhra-pradesh" },
+      { "id": "madhya-pradesh", "name": "Madhya Pradesh", "slug": "madhya-pradesh" },
+      { "id": "west-bengal", "name": "West Bengal", "slug": "west-bengal" },
+      { "id": "bihar", "name": "Bihar", "slug": "bihar" },
+      { "id": "pondicherry", "name": "Pondicherry", "slug": "pondicherry" },
+      { "id": "chhattisgarh", "name": "Chhattisgarh", "slug": "chhattisgarh" }
+    ],
+    "cities": [
+      { "id": "mumbai", "name": "Mumbai", "slug": "mumbai", "stateId": "maharashtra" },
+      { "id": "pune", "name": "Pune", "slug": "pune", "stateId": "maharashtra" },
+      { "id": "bangalore", "name": "Bangalore", "slug": "bangalore", "stateId": "karnataka" },
+      { "id": "mangalore", "name": "Mangalore", "slug": "mangalore", "stateId": "karnataka" },
+      { "id": "new-delhi", "name": "New Delhi", "slug": "new-delhi", "stateId": "delhi-ncr" },
+      { "id": "lucknow", "name": "Lucknow", "slug": "lucknow", "stateId": "uttar-pradesh" },
+      { "id": "chennai", "name": "Chennai", "slug": "chennai", "stateId": "tamil-nadu" },
+      { "id": "jaipur", "name": "Jaipur", "slug": "jaipur", "stateId": "rajasthan" },
+      { "id": "kota", "name": "Kota", "slug": "kota", "stateId": "rajasthan" },
+      { "id": "ahmedabad", "name": "Ahmedabad", "slug": "ahmedabad", "stateId": "gujarat" },
+      { "id": "vadodara", "name": "Vadodara", "slug": "vadodara", "stateId": "gujarat" },
+      { "id": "visakhapatnam", "name": "Visakhapatnam", "slug": "visakhapatnam", "stateId": "andhra-pradesh" },
+      { "id": "hyderabad", "name": "Hyderabad", "slug": "hyderabad", "stateId": "telangana" },
+      { "id": "indore", "name": "Indore", "slug": "indore", "stateId": "madhya-pradesh" },
+      { "id": "bhopal", "name": "Bhopal", "slug": "bhopal", "stateId": "madhya-pradesh" },
+      { "id": "jamshedpur", "name": "Jamshedpur", "slug": "jamshedpur", "stateId": "jharkhand" },
+      { "id": "ranchi", "name": "Ranchi", "slug": "ranchi", "stateId": "jharkhand" },
+      { "id": "kolkata", "name": "Kolkata", "slug": "kolkata", "stateId": "west-bengal" },
+      { "id": "patna", "name": "Patna", "slug": "patna", "stateId": "bihar" },
+      { "id": "pondicherry", "name": "Pondicherry", "slug": "pondicherry", "stateId": "pondicherry" },
+      { "id": "raipur", "name": "Raipur", "slug": "raipur", "stateId": "chhattisgarh" }
+    ],
+    "exams": [
+      { "id": "jee-advanced", "name": "JEE Advanced", "slug": "jee-advanced-joint-entrance-exam-advanced" },
+      { "id": "jee-main", "name": "JEE Main", "slug": "jee-main-joint-entrance-examination-main" },
+      { "id": "aeee", "name": "AEEE", "slug": "aaeee-avinashilingam-engineering-entrance-examination" },
+      { "id": "krlmpca-cet", "name": "KRLMPCA CET", "slug": "krlmpca-cet-karnataka-religious-and-linguistic-minority-professional-colleges-association-common-entrance-test" },
+      { "id": "jet-jain", "name": "JET - Jain Entrance Test", "slug": "jet-jain-entrance-test" },
+      { "id": "ts-pgecet", "name": "TS PGECET", "slug": "ap-pgecet-andhra-pradesh-post-graduate-engineering-common-entrance-test" },
+
+      { "id": "cat", "name": "CAT - Common Admission Test", "slug": "cat-common-admission-test" },
+      { "id": "mah-mba-cet", "name": "MAH MBA-CET", "slug": "mah-mba-cet-maharashtra-mba-common-entrance-test" },
+      { "id": "snap", "name": "SNAP", "slug": "snap-symbiosis-national-aptitude-test" },
+      { "id": "cmat", "name": "CMAT", "slug": "cmat-common-management-admission-test" },
+      { "id": "ibsat", "name": "IBSAT", "slug": "ibsat-ibs-aptitude-test" },
+      { "id": "nmat", "name": "NMAT", "slug": "nmat-nmat-by-gmac" },
+
+      { "id": "aieed", "name": "AIEED", "slug": "aieed-all-india-entrance-examination-for-design" },
+      { "id": "nift", "name": "NIFT Entrance Exam", "slug": "nift-entrance-exam-national-institute-of-fashion-technology-entrance-examination" },
+      { "id": "iicd", "name": "IICD Entrance Test", "slug": "iicd-entrance-test-indian-institute-of-crafts-and-design-entrance-test" },
+      { "id": "ceed", "name": "CEED", "slug": "ceed-common-entrance-examination-for-design" },
+      { "id": "upesdat", "name": "UPESDAT", "slug": "upesdat-upes-design-aptitude-test" },
+      { "id": "smeat", "name": "SMEAT", "slug": "smeat-srishti-manipal-entrance-and-aptitude-test" },
+
+      { "id": "clat", "name": "CLAT", "slug": "clat-common-law-admission-test" },
+      { "id": "nmims-lat", "name": "NMIMS-LAT", "slug": "nmims-lat-nmims-law-aptitude-test" },
+      { "id": "ap-lawcet", "name": "AP LAWCET", "slug": "ap-lawcet-andhra-pradesh-law-common-entrance-test" },
+      { "id": "ail-let", "name": "AIL LET", "slug": "ail-let-army-institute-of-law-entrance-test" },
+      { "id": "ailet-pg", "name": "AILET PG", "slug": "ailet-pg-all-india-law-entrance-test-for-llm" },
+      { "id": "aibe", "name": "AIBE", "slug": "aibe-all-india-bar-examination" },
+
+      { "id": "jet-media", "name": "JET Exam", "slug": "jet-exam-joint-entrance-test" },
+      { "id": "iimc", "name": "IIMC Entrance Exam", "slug": "iimc-entrance-exam-indian-institute-of-mass-communication-entrance-examination" },
+      { "id": "acj", "name": "ACJ Entrance Exam", "slug": "acj-entrance-exam-asian-college-of-journalism-entrance-examination" },
+      { "id": "gmcet", "name": "GMCET", "slug": "gmcet-global-media-common-entrance-test" },
+
+      { "id": "neet", "name": "NEET", "slug": "neet-national-eligibility-cum-entrance-test" },
+      { "id": "neet-mds", "name": "NEET MDS", "slug": "neet-mds-national-eligibility-cum-entrance-test-for-mds" },
+      { "id": "neet-pg", "name": "NEET PG", "slug": "neet-pg-national-eligibility-cum-entrance-test-for-post-graduate" },
+      { "id": "neet-ss", "name": "NEET SS", "slug": "neet-ss-national-eligibility-cum-entrance-test-super-specialty" },
+      { "id": "aiims-nursing", "name": "AIIMS NURSING", "slug": "aiims-nursing-all-india-institute-of-medical-sciences-nursing" },
+      { "id": "nild-cet", "name": "NILD CET", "slug": "nild-cet-national-institute-for-locomotor-disabilities-common-entrance-test" }
+    ],
+    "courses": [
+      { "id": "btech-cse", "name": "B.Tech - Computer Science", "slug": "b-tech-in-computer-science" },
+      { "id": "btech-aero", "name": "B.Tech - Aerospace Engineering", "slug": "b-tech-aerospace-engineering" },
+      { "id": "btech-chem", "name": "B.Tech - Chemical Engineering", "slug": "b-tech-chemical-engineering" },
+      { "id": "btech-civil", "name": "B.Tech - Civil Engineering", "slug": "b-tech-civil-engineering" },
+      { "id": "mtech-cs", "name": "M.Tech - Computer Science", "slug": "m-tech-computer-science" },
+      { "id": "mtech-ds", "name": "M.Tech - Data Science", "slug": "m-tech-data-science" },
+
+      { "id": "exec-pgdm", "name": "Executive PGDM", "slug": "executive-pgdm" },
+      { "id": "mba-risk", "name": "MBA - Risk Management", "slug": "mba-risk-management" },
+      { "id": "mba-ops", "name": "MBA - Operation Management", "slug": "mba-operations-management" },
+      { "id": "mba-fin", "name": "MBA - Finance Management", "slug": "mba-finance-management" },
+      { "id": "bba-tourism", "name": "BBA in Tourism Management", "slug": "bba-in-tourism-management" },
+      { "id": "mba-actuarial", "name": "MBA - Actuarial Science", "slug": "mba-actuarial-science" },
+
+      { "id": "bdes", "name": "Bachelor of Design", "slug": "bachelor-of-design" },
+      { "id": "bsc-game", "name": "B.Sc Game Designing and Development", "slug": "b-sc-game-designing-and-development" },
+      { "id": "mba-interior", "name": "MBA in Interior Design", "slug": "mba-in-interior-design" },
+      { "id": "ceramic-design", "name": "Ceramic Design", "slug": "ceramic-design" },
+      { "id": "ba-graphic-design", "name": "BA in Graphic Design", "slug": "ba-in-graphic-design" },
+      { "id": "landscape-design", "name": "Landscape Design", "slug": "landscape-design" },
+
+      { "id": "mbbs", "name": "MBBS", "slug": "bachelor-of-medicine-bachelor-of-surgery-mbbs-1" },
+      { "id": "bams", "name": "BAMS", "slug": "bachelor-of-ayurveda-medical-and-surgery" },
+      { "id": "md", "name": "Doctorate of Medicine", "slug": "doctorate-of-medicine" },
+      { "id": "bds", "name": "Bachelor of Dental Surgery", "slug": "bachelor-of-dental-surgery" },
+      { "id": "mds", "name": "Master of Dental Surgery", "slug": "master-of-dental-surgery" },
+      { "id": "gnm", "name": "General Nursing and Midwifery", "slug": "general-nursing-and-midwifery" },
+
+      { "id": "corp-law", "name": "Corporate Law", "slug": "corporate-law" },
+      { "id": "env-law", "name": "Environmental Law", "slug": "environmental-law" },
+      { "id": "maritime-law", "name": "Maritime Law", "slug": "maritime-law" },
+      { "id": "mba-biz-law", "name": "MBA in Business Law", "slug": "mba-in-business-law" },
+      { "id": "energy-law", "name": "Energy Law", "slug": "energy-law" },
+      { "id": "pgd-corp-law", "name": "Post Graduate Diploma in Corporate Law", "slug": "post-graduate-diploma-in-corporate-law" },
+
+      { "id": "fashion-comm", "name": "Fashion Communication", "slug": "fashion-communication" },
+      { "id": "fashion-illus", "name": "Fashion Illustration", "slug": "fashion-illustration" },
+      { "id": "diploma-broadcast", "name": "Diploma in Broadcast Journalism", "slug": "diploma-in-broadcast-journalism" },
+      { "id": "diploma-jmc", "name": "Diploma in Journalism and Mass Communication", "slug": "diploma-in-journalism-and-mass-communication" },
+      { "id": "bmad", "name": "Bachelors in Media Animation & Design", "slug": "bachelors-in-media-animation-design" },
+      { "id": "ma-convergent", "name": "Master of Arts in Convergent Journalism", "slug": "master-of-arts-in-convergent-journalism" }
+    ]
+  },
+
+  "streams": [
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "icon": "⚙️",
+      "basePath": "/university-list/engineering",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","uttar-pradesh","tamil-nadu","gujarat","telangana","jharkhand"] },
+          "template": "Top Engineering Colleges in {name}",
+          "link": { "path": "/university-list/engineering", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top Engineering Colleges in {name}",
+          "link": { "path": "/university-list/engineering", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["btech-cse","btech-aero","btech-chem","btech-civil","mtech-cs","mtech-ds"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["jee-advanced","jee-main","aeee","krlmpca-cet","jet-jain","ts-pgecet"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    },
+
+    {
+      "id": "medical",
+      "name": "Medical",
+      "icon": "🩺",
+      "basePath": "/university-list/medical",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","uttar-pradesh","tamil-nadu","rajasthan","gujarat","andhra-pradesh","telangana","madhya-pradesh","jharkhand","west-bengal","bihar"] },
+          "template": "Top Medical Colleges in {name}",
+          "link": { "path": "/university-list/medical", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top Medical Colleges in {name}",
+          "link": { "path": "/university-list/medical", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["mbbs","bams","md","bds","mds","gnm"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["neet","neet-mds","neet-pg","neet-ss","aiims-nursing","nild-cet"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    },
+
+    {
+      "id": "management",
+      "name": "MBA",
+      "icon": "📊",
+      "basePath": "/university-list/management",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","delhi-ncr","uttar-pradesh","tamil-nadu","gujarat","telangana","madhya-pradesh","west-bengal","bihar"] },
+          "template": "Top MBA Colleges in {name}",
+          "link": { "path": "/university-list/management", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top MBA Colleges in {name}",
+          "link": { "path": "/university-list/management", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["exec-pgdm","mba-risk","mba-ops","mba-fin","bba-tourism","mba-actuarial"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["cat","mah-mba-cet","snap","cmat","ibsat","nmat"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    },
+
+    {
+      "id": "design",
+      "name": "Design",
+      "icon": "✏️",
+      "basePath": "/university-list/design",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","delhi-ncr","uttar-pradesh","tamil-nadu"] },
+          "template": "Top Design Colleges in {name}",
+          "link": { "path": "/university-list/design", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top Design Colleges in {name}",
+          "link": { "path": "/university-list/design", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["bdes","bsc-game","mba-interior","ceramic-design","ba-graphic-design","landscape-design"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["aieed","nift","iicd","ceed","upesdat","smeat"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    },
+
+    {
+      "id": "law",
+      "name": "Law",
+      "icon": "⚖️",
+      "basePath": "/university-list/law",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","delhi-ncr","uttar-pradesh","tamil-nadu","rajasthan","gujarat","andhra-pradesh","telangana","madhya-pradesh","west-bengal","bihar"] },
+          "template": "Top Law Colleges in {name}",
+          "link": { "path": "/university-list/law", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top Law Colleges in {name}",
+          "link": { "path": "/university-list/law", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["corp-law","env-law","maritime-law","mba-biz-law","energy-law","pgd-corp-law"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["clat","nmims-lat","ap-lawcet","ail-let","ailet-pg","aibe"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    },
+
+    {
+      "id": "media",
+      "name": "Media",
+      "icon": "🎥",
+      "basePath": "/university-list/mass-communications",
+      "sections": [
+        {
+          "key": "states",
+          "label": "States",
+          "source": { "type": "taxonomy", "name": "states", "pick": ["maharashtra","karnataka","delhi-ncr","uttar-pradesh","tamil-nadu","pondicherry","chhattisgarh"] },
+          "template": "Top Media Colleges in {name}",
+          "link": { "path": "/university-list/mass-communications", "query": { "state": "{slug}" } }
+        },
+        {
+          "key": "cities",
+          "label": "Cities",
+          "source": { "type": "taxonomy", "name": "cities", "pick": ["mumbai","pune","bangalore","mangalore","new-delhi","lucknow","chennai","jaipur","kota","ahmedabad","vadodara","visakhapatnam","hyderabad","indore","bhopal","jamshedpur","ranchi","kolkata","patna","pondicherry","raipur"] },
+          "template": "Top Media Colleges in {name}",
+          "link": { "path": "/university-list/mass-communications", "query": { "city": "{slug}" } }
+        },
+        {
+          "key": "courses",
+          "label": "Courses",
+          "source": { "type": "taxonomy", "name": "courses", "pick": ["fashion-comm","fashion-illus","diploma-broadcast","diploma-jmc","bmad","ma-convergent"] },
+          "template": "{name}",
+          "link": { "path": "/courses/{slug}" }
+        },
+        {
+          "key": "exams",
+          "label": "Exams",
+          "source": { "type": "taxonomy", "name": "exams", "pick": ["jet-media","iimc","acj","gmcet"] },
+          "template": "{name}",
+          "link": { "path": "/exams/{slug}" }
+        }
+      ]
+    }
+  ]
+}
